@@ -1,0 +1,12 @@
+{
+  "name": "love-by-glam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private scheduled letters — Created & Designed by Glam",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
